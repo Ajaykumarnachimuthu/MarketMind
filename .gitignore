@@ -1,0 +1,218 @@
+# ====================
+# Node.js / JavaScript
+# ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ====================
+# Environment Variables
+# ====================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.backup
+*.env
+.env.*.local
+
+# ====================
+# Firebase Service Account (IMPORTANT!)
+# ====================
+*.json
+!package.json
+!tsconfig.json
+!firebase.json
+!manifest.json
+service-account.json
+firebase-admin-key.json
+*-service-account.json
+
+# ====================
+# Backend Specific
+# ====================
+backend/node_modules/
+backend/package-lock.json
+backend/.env
+backend/service-account.json
+backend/firebase-key.json
+backend/*.log
+backend/dist/
+backend/build/
+
+# ====================
+# Frontend Specific
+# ====================
+frontend/node_modules/
+frontend/package-lock.json
+frontend/.env
+frontend/.env.local
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+
+# ====================
+# React / Build Files
+# ====================
+*.log
+*.tmp
+*.temp
+build/
+dist/
+.vercel/
+.next/
+out/
+coverage/
+
+# ====================
+# IDE / Editor Files
+# ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/settings.json
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/libraries/
+.idea/httpRequests/
+
+# ====================
+# OS Generated Files
+# ====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.dll
+*.exe
+
+# ====================
+# Testing
+# ====================
+coverage/
+.nyc_output/
+*.test.js
+*.spec.js
+test-results/
+jest-coverage/
+
+# ====================
+# Debug Files
+# ====================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ====================
+# Temporary Files
+# ====================
+*.tmp
+*.temp
+*.cache
+.cache/
+.tmp/
+.temp/
+
+# ====================
+# API Keys & Secrets
+# ====================
+*.key
+*.pem
+*.crt
+*.csr
+secrets/
+credentials/
+api-keys.txt
+*.secret
+
+# ====================
+# Database Files
+# ====================
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+
+# ====================
+# Docker
+# ====================
+docker-compose.override.yml
+.docker/
+Dockerfile.dev
+
+# ====================
+# Python (if any)
+# ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# ====================
+# Java (if any)
+# ====================
+*.class
+*.jar
+*.war
+*.ear
+target/
+.classpath
+.project
+.settings/
+
+# ====================
+# Backup Files
+# ====================
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# ====================
+# Archive Files
+# ====================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ====================
+# Project Specific
+# ====================
+# Ignore all preloaded news files
+preloaded-news-*.json
+news-cache.json
+
+# Ignore test files
+test-*.js
+!test-*.js
+test-*.log
+
+# Ignore temp images
+*.png.tmp
+*.jpg.tmp
